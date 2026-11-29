@@ -106,6 +106,7 @@
 | [0225-implement-stack-using-queues](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0225-implement-stack-using-queues) |
 | [0838-design-linked-list](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0838-design-linked-list) |
 | [1582-design-browser-history](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1582-design-browser-history) |
+| [1797-design-authentication-manager](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1797-design-authentication-manager) |
 ## Math
 |  |
 | ------- |
@@ -133,6 +134,7 @@
 | [0234-palindrome-linked-list](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0234-palindrome-linked-list) |
 | [0838-design-linked-list](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0838-design-linked-list) |
 | [1582-design-browser-history](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1582-design-browser-history) |
+| [1797-design-authentication-manager](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1797-design-authentication-manager) |
 ## Recursion
 |  |
 | ------- |
@@ -144,6 +146,7 @@
 |  |
 | ------- |
 | [1582-design-browser-history](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1582-design-browser-history) |
+| [1797-design-authentication-manager](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1797-design-authentication-manager) |
 ## Data Stream
 |  |
 | ------- |
@@ -152,6 +155,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0141-linked-list-cycle) |
+| [1797-design-authentication-manager](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1797-design-authentication-manager) |
 ## Two Pointers
 |  |
 | ------- |
