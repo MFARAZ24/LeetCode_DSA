@@ -32,6 +32,7 @@
 | [0014-longest-common-prefix](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0079-word-search) |
+| [0187-repeated-dna-sequences](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0187-repeated-dna-sequences) |
 | [0572-subtree-of-another-tree](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0572-subtree-of-another-tree) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Binary Tree
@@ -49,6 +50,7 @@
 ## Hash Function
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0187-repeated-dna-sequences) |
 | [0572-subtree-of-another-tree](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0572-subtree-of-another-tree) |
 ## Binary Search Tree
 |  |
@@ -157,6 +159,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0141-linked-list-cycle) |
+| [0187-repeated-dna-sequences](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0187-repeated-dna-sequences) |
 | [1797-design-authentication-manager](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1797-design-authentication-manager) |
 ## Two Pointers
 |  |
@@ -232,6 +235,7 @@
 | ------- |
 | [0078-subsets](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0090-subsets-ii) |
+| [0187-repeated-dna-sequences](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0187-repeated-dna-sequences) |
 ## Matrix
 |  |
 | ------- |
@@ -253,4 +257,20 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0014-longest-common-prefix) |
+## Sliding Window
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0187-repeated-dna-sequences) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
