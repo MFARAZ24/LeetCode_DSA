@@ -74,6 +74,7 @@
 | [0682-baseball-game](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0682-baseball-game) |
 | [0881-boats-to-save-people](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0881-boats-to-save-people) |
 | [0948-sort-an-array](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0948-sort-an-array) |
+| [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 | [1582-design-browser-history](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1582-design-browser-history) |
 | [1802-number-of-students-unable-to-eat-lunch](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1929-concatenation-of-array) |
@@ -186,6 +187,7 @@
 | ------- |
 | [0881-boats-to-save-people](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0881-boats-to-save-people) |
 | [0948-sort-an-array](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0948-sort-an-array) |
+| [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -246,6 +248,7 @@
 | ------- |
 | [0881-boats-to-save-people](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0881-boats-to-save-people) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts) |
 ## Trie
 |  |
 | ------- |
