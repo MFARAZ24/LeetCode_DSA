@@ -13,6 +13,7 @@
 | [0572-subtree-of-another-tree](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0572-subtree-of-another-tree) |
 | [0784-insert-into-a-binary-search-tree](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0784-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0938-range-sum-of-bst) |
+| [3820-pythagorean-distance-nodes-in-a-tree](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/3820-pythagorean-distance-nodes-in-a-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -239,6 +240,7 @@
 | [0100-same-tree](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/0226-invert-binary-tree) |
+| [3820-pythagorean-distance-nodes-in-a-tree](https://github.com/MFARAZ24/LeetCode_DSA/tree/master/3820-pythagorean-distance-nodes-in-a-tree) |
 ## Greedy
 |  |
 | ------- |
